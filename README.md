@@ -7,7 +7,7 @@ controller with anti-windup, and CAN signal packing (Intel and Motorola byte ord
 It is developed requirements-first and verified with unit tests, static analysis,
 code coverage and a CI pipeline.
 
-![Demo scenario](docs/cruise_demo.png)
+![Demo scenario](docs/cruise_demo_events.png)
 
 *Demo scenario (60 s): activation at 80 km/h, 15 s uphill, brake at 45 s, speed
 signal failure at 55 s.*
